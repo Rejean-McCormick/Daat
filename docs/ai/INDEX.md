@@ -1,5 +1,12 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](../MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](../CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — Daat
+
+> **Architecture cible — décision du 28 novembre 2026.** Le socle lexical relève de diK ; DaaT et IK conservent strictement leurs responsabilités de transfert et d’admission. Voir [la nouvelle référence](../DIK_ARCHITECTURE_CIBLE_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
 
 **Rôle observé :** Pont d'interopérabilité et d'alignement externe; candidat de Context Bundles locaux filtrés par droits.
 
