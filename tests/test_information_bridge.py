@@ -81,7 +81,7 @@ def test_bundle_roundtrip_and_tamper_refusal(tmp_path):
     x,b=demo();target=tmp_path/'export'
     ContextBuilder(x.corpus).export(b,target)
     assert verify_export(target)['valid']
-    assert 'DONNÉES NON FIABLES' in (target/'prompt-chatgpt.md').read_text()
+    assert 'DONNÉES NON FIABLES' in (target/'prompt-chatgpt.md').read_text(encoding='utf-8')
     with (target/'context-bundle.json').open('a') as out:out.write('changed')
     with pytest.raises(BridgeError): verify_export(target)
     with pytest.raises(BridgeError):ContextBuilder(x.corpus).export(b,target)
