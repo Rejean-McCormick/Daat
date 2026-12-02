@@ -1,0 +1,92 @@
+{
+  "format": "koa.owner-contract-catalog.v1",
+  "owner": "Rejean-McCormick/Daat",
+  "classification": "OBSERVED_SNAPSHOT_CANDIDATE",
+  "contracts": [
+    {
+      "id": "daat.schema:adapter-manifest.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": "0.1.0-prototype",
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/daat/adapter-manifest.schema.json",
+          "sha256": "d6bf60fa5a485de91bbbd70cfee9cf0ce75cb159cd40fccac671ab011ca5fa8f"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:kristal-review-handoff.prototype.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": "0.1.0",
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/daat/kristal-review-handoff.prototype.schema.json",
+          "sha256": "8342334a8f43ad835b19fb2fd6501a03a4a46c6565f521d421ebfd1744868eff"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:mapping-profile.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": "0.2.0-draft",
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/daat/mapping-profile.schema.json",
+          "sha256": "acf5b4f7a4a365c7fd2e1c5a5b9bb832450e04d00893e649984a88d3951c3f12"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:context-bundle.example.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": null,
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/daat/context-bundle.example.schema.json",
+          "sha256": "63fb2fc54bf2e87ed2ef5230b0f97532eb882beae754153307e3d427ca633ebb"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:source-job.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": null,
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/daat/source-job.schema.json",
+          "sha256": "e13c31eec00bb09dd71784a7eb22610725d85b85434153f425ef5713a591662a"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    }
+  ]
+}
