@@ -23,6 +23,9 @@ def readiness(export:Path|None=None)->dict[str,Any]:
              'owner_connector_certified':False,'source_rights_granted':False})
     report={'schema':'daat.information-bridge-readiness/1.0-local',
         'generated_at':utcnow(), 'result':'NOT_PRODUCTION_QUALIFIED',
+        'connection_observation':{'method':'none','active_connections':None,
+                                  'live_connectivity_verified':False,
+                                  'catalog_entries_are_connections':False},
         'registry':{'profiles':len(profiles),'families':len(registry.families),
                     'official_docs_profiles':len(official),'unverified_docs_profiles':len(profiles)-len(official),
                     'access_methods':methods},'platforms':status,

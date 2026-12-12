@@ -4,6 +4,8 @@
 
 # DaaT 0.5.0 — Information bridge implementation candidate
 
+> **Deployment scope — 2026-12-12:** DaaT is the external interoperability boundary. The maintainer declares zero active connections (internal or external). Local tools and manual workflows remain usable; historical Kristal v6 and prototype links are not mandatory live integrations. [Current deployment scope](docs/40-CURRENT-DEPLOYMENT-SCOPE.md).
+
 **New non-Kristal workflow:** `LANCER_DAAT_PONT_INFORMATION.pyw` opens a silent local Windows Studio. It builds rights-filtered, source-grounded **ChatGPT Context Bundles** from manually supplied or owner-approved materials. Source registry: **89 research profiles / 36 families**, not 89 operational connectors. No auto scraping, ChatGPT transfer, owner approval, canonical build or publishing.
 
 `python -m daat.information_bridge.cli --help` provides catalog, conservative route planning, local build, batch context splitting, integrity check, manual AI candidate checking, and readiness reporting. See [implementation status and limitations](docs/pont-information/IMPLEMENTATION-0.5.0.md). Existing 0.4.x commands are preserved as legacy paths. The Studio also has same-folder bulk file import, a manual ChatGPT answer-review tab, correction prompt, and per-context `feedback.json` / `FEEDBACK-DAAT.md`. [Actual tests and limitations](RELEASE-VALIDATION-0.5.0.md).
